@@ -4,16 +4,16 @@ C++ exercises and studies from my Computer Engineering coursework at the Federal
 
 ## Contents
 
-### `Algorithns and data structers/`
+### `data-structures/`
 
 Exam-study implementations of classic data structures:
 
-- **`estudo_prova_abb.cpp`** — a recursive binary search tree (BST) with insertion, removal, search, in-order / pre-order / post-order traversals, height calculation, and leaf counting, plus a test program in `main`.
-- **`estudo_prova_pilha.cpp`** — a linked stack implementation with push, pop, top inspection, printing, and a routine that filters the stack keeping only odd values.
+- **`binary-search-tree.cpp`** — a recursive binary search tree (BST) with insertion, removal, search, in-order / pre-order / post-order traversals, height calculation, and leaf counting, plus a test program in `main`.
+- **`stack.cpp`** — a linked stack implementation with push, pop, top inspection, printing, and a routine that filters the stack keeping only odd values.
 
-### `tlista6/`
+### `exercise-list-06-arrays/`
 
-Solutions to Exercise List #6 — Arrays, from the Programming Logic course (ECOI2202). The original assignment is included as `2026_ECOI2202_Lista06.pdf`. Topics covered include:
+Solutions to Exercise List #6 — Arrays, from the Programming Logic course (ECOI2202). The original assignment PDF is kept at `tlista6/2026_ECOI2202_Lista06.pdf`. Files are numbered by question (`q01.cpp`, `q02.cpp`, …); there is no `q03.cpp`. Topics covered include:
 
 - separating even and odd numbers, and multiples of 2 and 3;
 - a small inventory-control program (product codes, stock, and customer orders);
@@ -24,7 +24,7 @@ Solutions to Exercise List #6 — Arrays, from the Programming Logic course (ECO
 - an interactive menu to find, edit, and print array cells;
 - checking whether all elements fall inside a given interval.
 
-### `tlista7/`
+### `exercise-list-07-matrices/`
 
 Nine solutions focused on matrices, including:
 
